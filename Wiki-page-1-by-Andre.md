@@ -17,6 +17,6 @@ link to [[A Wiki Page by Jon]]
 
 __________________________________________ 
 
-something after the line/
+something after the line/  
 something after the /
 
