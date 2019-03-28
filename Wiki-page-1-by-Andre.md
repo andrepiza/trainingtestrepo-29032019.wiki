@@ -1,4 +1,4 @@
-link to [[A Wiki Page by Jon]]
+link to [[Home]]
 
 > This is a quotation
 
